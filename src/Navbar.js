@@ -178,7 +178,7 @@ function ContactSection() {
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="e.g. Rahul Sharma"
+                placeholder="e.g. abc name"
                 required
               />
             </div>
@@ -191,7 +191,7 @@ function ContactSection() {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="e.g. rahul@example.com"
+                placeholder="e.g. abc@example.com"
                 required
               />
             </div>
@@ -265,7 +265,7 @@ function Navbar() {
     setMenuOpen(false);
   };
 
-  // ONLY THE TWO REQUESTED KEY PROJECTS
+  // KEY & LIVE PRODUCTION PROJECTS
   const projects = [
     {
       id: "ai-task-manager",
@@ -291,8 +291,9 @@ function Navbar() {
         "HTML5",
         "CSS3"
       ],
-      demoUrl: "https://ai-task-manager-web.vercel.app",
-      codeUrl: "https://github.com/sakhareprajakta",
+      demoUrl: "https://ai-task-managment.vercel.app/",
+      liveLabel: "Live Project 🚀",
+      codeUrl: "https://github.com/sakhareprajakta/Ai-Task-Managment",
       icon: "🤖"
     },
     {
@@ -316,9 +317,104 @@ function Navbar() {
         "REST APIs",
         "DOM Manipulation"
       ],
-      demoUrl: "https://github.com/sakhareprajakta",
-      codeUrl: "https://github.com/sakhareprajakta",
+      codeUrl: "https://github.com/sakhareprajakta/Advanced-Job-Application-Automation-for-Workday",
       icon: "⚡"
+    },
+    {
+      id: "telecom-billing-system",
+      title: "Telecom Billing System ",
+      badge: "Full-Stack / MERN + Docker",
+      description:
+        "Full-stack Telecom Billing and Customer Management System designed to manage subscriber accounts, telecom tariffs, call detail records (CDR), automated invoice calculations, and billing operations.",
+      highlights: [
+        "Implemented multi-role RBAC across Admin (tariff plans, batch billing, revenue telemetry), Support (360° customer profiles & CDR lookup), and Customer (usage tracking & tax invoices).",
+        "Built an authoritative backend billing engine computing base plans, extra data/SMS usage, discounts, and 18% GST with idempotent bill settlement.",
+        "Developed with React.js, Redux Toolkit, Tailwind CSS, Node.js, Express.js, MongoDB, JWT authentication, and Docker Compose."
+      ],
+      techStack: [
+        "React.js",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "RBAC",
+        "Docker"
+      ],
+      codeUrl: "https://github.com/sakhareprajakta/Telecom-Billing-System",
+      icon: "📡"
+    },
+    {
+      id: "vetzone-store",
+      title: "VetZone — Livestock Care & Franchise Platform",
+      badge: "Live on Server",
+      description:
+        "Live React web platform for VetZone (an initiative by Vetrina Healthcare Pvt. Ltd.), bringing quality livestock nutrition products, practical farming guidance, and franchise opportunities closer to farmers.",
+      highlights: [
+        "Showcases animal feed supplements, dairy premixes, poultry concentrates, and livestock farming tools and accessories.",
+        "Highlights franchise network opportunities for local entrepreneurs and veterinary supply storefronts across India.",
+        "Built as a fast, mobile-first React single-page application deployed live in production."
+      ],
+      techStack: [
+        "React.js",
+        "JavaScript (ES6+)",
+        "Vite",
+        "HTML5",
+        "CSS3",
+        "Responsive UI",
+        "REST APIs"
+      ],
+      demoUrl: "https://vetzone.store/",
+      liveLabel: "Visit vetzone.store",
+      icon: "🐄"
+    },
+    {
+      id: "narikisan",
+      title: "NariKisan — Women in Livestock Farming",
+      badge: "Live on Server",
+      description:
+        "Live web platform for NariKisan (Dairy Health and Nutrition Initiative India Foundation), supporting India's women livestock and dairy farmers with training, resources, and community networks.",
+      highlights: [
+        "Presents skill development, entrepreneurship, and financial literacy initiatives empowering rural women farmers.",
+        "Structured responsive sections for training programs, sustainable dairy practices, and community outreach.",
+        "Engineered with React.js for smooth navigation, fast rendering, and cross-device accessibility."
+      ],
+      techStack: [
+        "React.js",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3",
+        "Responsive Design",
+        "SPA"
+      ],
+      demoUrl: "https://narikisan.com/",
+      liveLabel: "Visit narikisan.com",
+      icon: "🌾"
+    },
+    {
+      id: "vetrina-healthcare",
+      title: "Vetrina Healthcare — Animal Nutrition & Health",
+      badge: "Live on Server",
+      description:
+        "Official live production website for Vetrina Healthcare Pvt. Ltd., delivering animal nutrition, veterinary healthcare, livestock feed supplements, and farm productivity solutions.",
+      highlights: [
+        "Covers specialized nutritional solutions across cattle, poultry, sheep, goats, swine, companion pets, and exotic animals.",
+        "Implements comprehensive SEO metadata, structured product navigation, and responsive cross-browser layouts.",
+        "Connects company outreach initiatives including VetZone and farmer education programs on a live production server."
+      ],
+      techStack: [
+        "React.js",
+        "JavaScript (ES6+)",
+        "HTML5",
+        "CSS3",
+        "SEO Optimization",
+        "REST APIs",
+        "VPS / Cloud"
+      ],
+      demoUrl: "https://vetrinahealthcare.com/",
+      liveLabel: "Visit vetrinahealthcare.com",
+      icon: "🩺"
     }
   ];
 
@@ -358,6 +454,7 @@ function Navbar() {
       title: "Full Stack Development Internship",
       issuer: "Cognifyz Technologies",
       date: "Nov 2025 – Dec 2025",
+
       image: "/certificates/internship_cognifyz.png",
       pdfUrl: "/certificates/internship_cognifyz.pdf",
       skills: ["Full Stack Development", "React.js", "Node.js", "REST APIs", "Teamwork"],
@@ -438,12 +535,12 @@ function Navbar() {
             </h1>
 
             <div className="role-container">
-              <span className="role-prefix">I am a </span>
+              <span className="role-prefix">Looking for a role</span>
               <span className="role-animated">{roles[roleIndex]}</span>
             </div>
 
             <p className="hero-bio">
-              Full-Stack Developer with <strong>2+ years of experience</strong> building
+              Full-Stack  Web Developer with <strong>2+ years of experience</strong> building
               responsive, production-grade applications with <strong>React.js, Redux Toolkit</strong> on the
               frontend and <strong>Node.js/Express.js</strong> on the backend. Skilled in JWT/RBAC security,
               RESTful APIs, Gemini AI integration, and cloud deployments across Vercel, AWS, and VPS.
@@ -467,7 +564,7 @@ function Navbar() {
 
             <div className="hero-actions">
               <a
-                href="/Prajakta_Sakhare_Resume.pdf"
+                href="/Sakhare_Prajakta_Fullstack_Developer.pdf"
                 className="btn-primary"
                 download="Prajakta_Sakhare_Resume.pdf"
                 target="_blank"
@@ -583,19 +680,19 @@ function Navbar() {
                 Hello! I'm Prajakta, an <span className="highlight">Experienced Web Developer</span> based in Pune, India.
               </h3>
               <p>
-                With over <strong>2+ years of production experience as a Web Developer</strong> at{" "}
-                <strong>Vetrina Healthcare Pvt. Ltd.</strong>, I specialize in engineering responsive,
+                With over <strong>2+ years of experience as a Web Developer</strong> at{" "}
+                <strong>Vetrina Healthcare Pvt. Ltd.</strong> I specialize in developing responsive,
                 scalable applications with <strong>React.js, Redux Toolkit</strong> on the frontend and{" "}
                 <strong>Node.js / Express.js</strong> on the backend.
               </p>
               <p>
-                I have designed and delivered secure REST APIs, implemented JWT-based Role-Based
+                I have designed and delivered secure REST APIs, implemented JWT authentication , Role-Based
                 Access Control (RBAC), and integrated both <strong>MySQL</strong> and <strong>MongoDB</strong>{" "}
                 databases. I frequently integrate modern AI tools, including the <strong>Gemini AI API</strong>{" "}
                 for smart auto-suggestions, task prioritization, and predictive logic to accelerate delivery.
               </p>
               <p>
-                I hold a <strong>Master's Degree in Computer Science (M.Sc)</strong> from Rajarshi Shahu
+                I hold a <strong>Master's Degree in Computer Science M.Sc(cs)</strong> from Rajarshi Shahu
                 Mahavidyalaya with an 8.20 CGPA. I stay on the cutting edge by integrating modern AI-assisted
                 coding workflows, adhering to best web performance practices (code splitting, caching,
                 lazy loading), and deploying across <strong>AWS, Vercel, and VPS environments</strong>.
@@ -887,23 +984,29 @@ function Navbar() {
         </div>
       </section>
 
-      {/* ================= PROJECTS SECTION (ONLY THE TWO REQUESTED PROJECTS) ================= */}
+      {/* ================= PROJECTS SECTION ================= */}
       <section id="projects" className="projects-section">
         <div className="section-header">
-          <span className="section-badge">Key Projects</span>
+          <span className="section-badge">Key Projects &amp; Live Websites</span>
           <h2 className="section-title">Featured Projects</h2>
           <p className="section-subtitle">
-            Core production-grade full-stack applications with AI integrations and browser automation
+            Full-stack AI &amp; automation builds alongside live production websites deployed on server
           </p>
         </div>
 
         {/* Projects Grid */}
-        <div className="projects-grid two-projects-grid">
+        <div className="projects-grid two-col-projects-grid">
           {projects.map((project) => (
-            <div key={project.id} className="project-card featured-project-card">
+            <div
+              key={project.id}
+              className="project-card featured-project-card"
+            >
               <div className="project-card-header">
                 <span className="project-avatar-icon">{project.icon}</span>
-                <span className="project-badge">{project.badge}</span>
+                <span className={`project-badge ${project.badge === "Live on Server" ? "live-server-badge" : ""}`}>
+                  {project.badge === "Live on Server" && <span className="live-dot"></span>}
+                  {project.badge}
+                </span>
               </div>
 
               <div className="project-card-content">
@@ -928,33 +1031,37 @@ function Navbar() {
               </div>
 
               <div className="project-card-footer">
-                <a
-                  href={project.demoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-btn demo-btn"
-                  title="Open Live Project"
-                >
-                  <span>Live Project 🚀</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                    <polyline points="15 3 21 3 21 9"></polyline>
-                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                  </svg>
-                </a>
+                {project.demoUrl && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-btn demo-btn"
+                    title="Open Live Website"
+                  >
+                    <span>{project.liveLabel || "Live Project 🚀"}</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                )}
 
-                <a
-                  href={project.codeUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-btn code-btn"
-                  title="View GitHub Repository"
-                >
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
-                  </svg>
-                  <span>Code Repo</span>
-                </a>
+                {project.codeUrl && (
+                  <a
+                    href={project.codeUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="project-btn code-btn"
+                    title="View GitHub Repository"
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                    </svg>
+                    <span>Code Repo</span>
+                  </a>
+                )}
               </div>
             </div>
           ))}
