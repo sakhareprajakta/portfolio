@@ -342,7 +342,7 @@ function Navbar() {
         "RBAC",
         "Docker"
       ],
-      codeUrl: "https://github.com/sakhareprajakta/Telecom-Billing-System",
+      codeLocked: true,
       icon: "📡"
     },
     {
@@ -680,9 +680,10 @@ function Navbar() {
                 Hello! I'm Prajakta, an <span className="highlight">Experienced Web Developer</span> based in Pune, India.
               </h3>
               <p>
-                With over <strong>2+ years of experience as a Web Developer</strong> at{" "}
-                <strong>Vetrina Healthcare Pvt. Ltd.</strong> I specialize in developing responsive,
-                scalable applications with <strong>React.js, Redux Toolkit</strong> on the frontend and{" "}
+                With over <strong>2+ years of experience</strong> across{" "}
+                <strong>Delfine India Pvt. Ltd.</strong> and{" "}
+                <strong>Vetrina Healthcare Pvt. Ltd.</strong>, I specialize in developing responsive,
+                scalable applications with <strong>React.js, Next.js, Redux Toolkit</strong> on the frontend and{" "}
                 <strong>Node.js / Express.js</strong> on the backend.
               </p>
               <p>
@@ -737,7 +738,7 @@ function Navbar() {
                 </li>
                 <li>
                   <span className="detail-label">Experience:</span>
-                  <span className="detail-value">2+ Years (Nov 2023 - Nov 2025)</span>
+                  <span className="detail-value">2+ Years (Nov 2023 – Present)</span>
                 </li>
                 <li>
                   <span className="detail-label">Education:</span>
@@ -928,55 +929,145 @@ function Navbar() {
         </div>
 
         <div className="experience-timeline">
+          {/* Role 1: Delfine India Pvt. Ltd */}
           <div className="timeline-item">
             <div className="timeline-dot"></div>
             <div className="timeline-card">
               <div className="timeline-header">
                 <div>
-                  <h3 className="role-title">Web Developer (Frontend | Backend)</h3>
+                  <h3 className="role-title">Software Developer</h3>
                   <h4 className="company-title">
-                    Vetrina Healthcare Pvt. Ltd. <span className="location-pill">Pune, Maharashtra | Full-Time</span>
+                    Delfine India Pvt. Ltd <span className="location-pill">Pune (Remote)</span>
                   </h4>
                 </div>
                 <div className="timeline-period">
-                  <span>Nov 2023 – Nov 2025</span>
-                  <span className="period-badge">2 Years Full-Time</span>
+                  <span>Dec 2025 – Present</span>
+                  <span className="period-badge">Current Role</span>
                 </div>
               </div>
 
               <div className="timeline-body">
                 <ul className="achievements-list">
                   <li>
-                    <strong>Responsive Web Applications:</strong> Developed and maintained responsive web applications using React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, and jQuery, improving cross-device usability and reducing UI-related issues by approximately 25%.
+                    <strong>Responsive Web Applications:</strong> Designed, developed, and maintained responsive web applications using React.js, JavaScript (ES6+), HTML5, CSS3, and Bootstrap, improving cross-device usability and reducing UI-related issues by approximately 25%.
                   </li>
                   <li>
-                    <strong>Reusable Architecture:</strong> Built reusable React components using Functional Components, React Hooks, Context API, and Redux, reducing repetitive frontend development effort by approximately 30%.
+                    <strong>Backend &amp; Deployments:</strong> Developed Node.js/Express.js backend APIs with MongoDB/MySQL and deployed applications on AWS and VPS using Git/GitHub, supporting reliable releases and maintenance.
                   </li>
                   <li>
-                    <strong>Backend APIs &amp; Databases:</strong> Developed backend APIs using Node.js and Express.js and integrated MongoDB/MySQL, improving data-management workflow and application reliability.
+                    <strong>Reusable Architecture:</strong> Built reusable, maintainable, and scalable components using React Functional Components, Hooks, Context API, and Redux, reducing repetitive frontend development effort by approximately 30%.
                   </li>
                   <li>
-                    <strong>Asynchronous Data Flow:</strong> Integrated RESTful APIs using AJAX, Fetch, and Axios, optimizing asynchronous data handling and reducing unnecessary page reloads by approximately 30%.
+                    <strong>Feature Delivery &amp; Security:</strong> Implemented CRUD operations, dynamic forms, validation, search, filtering, pagination, and authentication/authorization with role-based access control (RBAC), improving feature delivery efficiency by approximately 25%.
                   </li>
                   <li>
-                    <strong>Feature Delivery &amp; Security:</strong> Implemented CRUD operations, dynamic forms, validation, search, filtering, pagination, and role-based functionality, improving feature delivery efficiency by approximately 25%.
-                  </li>
-                  <li>
-                    <strong>DevOps &amp; Releases:</strong> Used Git/GitHub for version control and deployed applications using AWS and VPS, supporting reliable application releases and maintenance.
+                    <strong>API Integration:</strong> Integrated RESTful APIs and third-party services using Axios, Fetch, and AJAX, working closely with backend developers and reducing unnecessary page reloads by approximately 30%.
                   </li>
                 </ul>
 
                 <div className="tech-used-pills">
                   <span>React.js</span>
+                  <span>JavaScript (ES6+)</span>
                   <span>Node.js</span>
                   <span>Express.js</span>
                   <span>Redux</span>
                   <span>Context API</span>
                   <span>MongoDB</span>
                   <span>MySQL</span>
+                  <span>RBAC</span>
                   <span>AWS</span>
                   <span>VPS</span>
                   <span>Git/GitHub</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Role 2: Web Developer - Vetrina Healthcare Pvt. Ltd */}
+          <div className="timeline-item">
+            <div className="timeline-dot"></div>
+            <div className="timeline-card">
+              <div className="timeline-header">
+                <div>
+                  <h3 className="role-title">Web Developer</h3>
+                  <h4 className="company-title">
+                    Vetrina Healthcare Pvt. Ltd <span className="location-pill">Pune, Maharashtra</span>
+                  </h4>
+                </div>
+                <div className="timeline-period">
+                  <span>Nov 2024 – Nov 2025</span>
+                  <span className="period-badge">1 Year Full-Time</span>
+                </div>
+              </div>
+
+              <div className="timeline-body">
+                <ul className="achievements-list">
+                  <li>
+                    <strong>Full-Stack Development:</strong> Developed and maintained web applications using React.js for the frontend and Node.js/Express.js for the backend.
+                  </li>
+                  <li>
+                    <strong>UI Components &amp; State:</strong> Built reusable, responsive UI components with React Hooks and managed application state.
+                  </li>
+                  <li>
+                    <strong>RESTful APIs:</strong> Designed and integrated RESTful APIs, connecting React interfaces with Node.js services and databases.
+                  </li>
+                  <li>
+                    <strong>Debugging &amp; Reliability:</strong> Debugged issues and optimized performance to keep features reliable and maintainable.
+                  </li>
+                  <li>
+                    <strong>Performance Optimization:</strong> Analysed and optimized application speed, performance, and scalability using caching, code splitting, and image optimization.
+                  </li>
+                </ul>
+
+                <div className="tech-used-pills">
+                  <span>React.js</span>
+                  <span>React Hooks</span>
+                  <span>Node.js</span>
+                  <span>Express.js</span>
+                  <span>REST APIs</span>
+                  <span>Caching</span>
+                  <span>Code Splitting</span>
+                  <span>Image Optimization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Role 3: Back Office Operations - Vetrina Healthcare Pvt. Ltd */}
+          <div className="timeline-item">
+            <div className="timeline-dot"></div>
+            <div className="timeline-card">
+              <div className="timeline-header">
+                <div>
+                  <h3 className="role-title">Back Office Operations</h3>
+                  <h4 className="company-title">
+                    Vetrina Healthcare Pvt. Ltd <span className="location-pill">Pune, Maharashtra</span>
+                  </h4>
+                </div>
+                <div className="timeline-period">
+                  <span>Nov 2023 – Nov 2024</span>
+                  <span className="period-badge">1 Year Full-Time</span>
+                </div>
+              </div>
+
+              <div className="timeline-body">
+                <ul className="achievements-list">
+                  <li>
+                    <strong>Records &amp; Documentation:</strong> Managed data entry and maintained accurate company records and documentation.
+                  </li>
+                  <li>
+                    <strong>Data Accuracy:</strong> Verified and updated information to ensure data accuracy and consistency.
+                  </li>
+                  <li>
+                    <strong>Reporting &amp; Coordination:</strong> Prepared reports and coordinated with internal teams to support daily business operations.
+                  </li>
+                </ul>
+
+                <div className="tech-used-pills">
+                  <span>Data Management</span>
+                  <span>Documentation</span>
+                  <span>Reporting</span>
+                  <span>Team Coordination</span>
                 </div>
               </div>
             </div>
@@ -1061,6 +1152,23 @@ function Navbar() {
                     </svg>
                     <span>Code Repo</span>
                   </a>
+                )}
+
+                {project.codeLocked && (
+                  <div
+                    className="project-btn code-btn project-btn-locked"
+                    role="button"
+                    aria-disabled="true"
+                    title="Private Repository — GitHub Access Restricted"
+                  >
+                    <span className="locked-btn-blur" aria-hidden="true">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                      </svg>
+                      <span>Code Repo</span>
+                    </span>
+                    <span className="locked-btn-overlay">🔒 Private Access</span>
+                  </div>
                 )}
               </div>
             </div>

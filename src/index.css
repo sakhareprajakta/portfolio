@@ -1272,6 +1272,46 @@ a {
   transform: translateY(-2px);
 }
 
+.project-btn-locked {
+  position: relative;
+  overflow: hidden;
+  cursor: not-allowed;
+  user-select: none;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px dashed rgba(148, 163, 184, 0.3);
+}
+
+.project-btn-locked:hover {
+  background: rgba(15, 23, 42, 0.85);
+  color: var(--text-sub);
+  border-color: rgba(148, 163, 184, 0.3);
+  transform: none;
+}
+
+.locked-btn-blur {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  filter: blur(3.5px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.locked-btn-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-sub);
+  letter-spacing: 0.3px;
+  background: rgba(11, 15, 25, 0.35);
+  backdrop-filter: blur(1px);
+  pointer-events: none;
+}
+
 /* ==========================================================================
    CERTIFICATIONS SECTION (WITH ACTUAL IMAGES & MODAL VIEWER)
    ========================================================================== */
