@@ -36,7 +36,7 @@ function ContactSection() {
       message: formData.message,
     };
 
-    const mailtoLink = `mailto:sakhareprajakta2@gmail.com?subject=${encodeURIComponent(
+    const mailtoLink = `mailto:prajaktasakhare890@gmail.com?subject=${encodeURIComponent(
       `Portfolio Inquiry from ${formData.name || "Visitor"}`
     )}&body=${encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
@@ -120,7 +120,8 @@ function ContactSection() {
               <div className="contact-icon">✉️</div>
               <div>
                 <h4>Email</h4>
-                <a href="mailto:sakhareprajakta2@gmail.com">sakhareprajakta2@gmail.com</a>
+                <a href="mailto:
+                prajaktasakhare890@gmail.com">prajaktasakhare890@gmail.com</a>
               </div>
             </div>
 
@@ -540,7 +541,7 @@ function Navbar() {
             </div>
 
             <p className="hero-bio">
-              Full-Stack  Web Developer with <strong>2+ years of experience</strong> building
+              Software Developer with <strong>2+ years of experience</strong> building
               responsive, production-grade applications with <strong>React.js, Redux Toolkit</strong> on the
               frontend and <strong>Node.js/Express.js</strong> on the backend. Skilled in JWT/RBAC security,
               RESTful APIs, Gemini AI integration, and cloud deployments across Vercel, AWS, and VPS.
@@ -564,7 +565,7 @@ function Navbar() {
 
             <div className="hero-actions">
               <a
-                href="/Sakhare_Prajakta_Fullstack_Developer.pdf"
+                href="/Prajakta_Sakhare_SD_Resume_24_12_2026.pdf"
                 className="btn-primary"
                 download="Prajakta_Sakhare_Resume.pdf"
                 target="_blank"
@@ -677,7 +678,7 @@ function Navbar() {
           <div className="about-left">
             <div className="about-narrative">
               <h3>
-                Hello! I'm Prajakta, an <span className="highlight">Experienced Web Developer</span> based in Pune, India.
+                Hello! I'm Prajakta, an <span className="highlight">Experienced software Developer</span> based in Pune, India.
               </h3>
               <p>
                 With over <strong>2+ years of experience</strong> across{" "}
@@ -734,7 +735,7 @@ function Navbar() {
                 </li>
                 <li>
                   <span className="detail-label">Role:</span>
-                  <span className="detail-value">Web Developer (React | Node.js)</span>
+                  <span className="detail-value">Software Developer (React | Node.js)</span>
                 </li>
                 <li>
                   <span className="detail-label">Experience:</span>
@@ -750,7 +751,7 @@ function Navbar() {
                 </li>
                 <li>
                   <span className="detail-label">Email:</span>
-                  <span className="detail-value">sakhareprajakta2@gmail.com</span>
+                  <span className="detail-value">prajaktasakhare890@gmail.com</span>
                 </li>
                 <li>
                   <span className="detail-label">Availability:</span>
@@ -759,7 +760,7 @@ function Navbar() {
               </ul>
 
               <div className="about-cta-box">
-                <p>Looking for an experienced Web Developer for your team?</p>
+                <p>Looking for an experienced Software Developer for your team?</p>
                 <a href="#contact" className="btn-primary full-width">
                   Let's Connect
                 </a>
@@ -983,13 +984,13 @@ function Navbar() {
             </div>
           </div>
 
-          {/* Role 2: Web Developer - Vetrina Healthcare Pvt. Ltd */}
+          {/* Role 2: Software Developer - Vetrina Healthcare Pvt. Ltd */}
           <div className="timeline-item">
             <div className="timeline-dot"></div>
             <div className="timeline-card">
               <div className="timeline-header">
                 <div>
-                  <h3 className="role-title">Web Developer</h3>
+                  <h3 className="role-title">Software Developer</h3>
                   <h4 className="company-title">
                     Vetrina Healthcare Pvt. Ltd <span className="location-pill">Pune, Maharashtra</span>
                   </h4>
