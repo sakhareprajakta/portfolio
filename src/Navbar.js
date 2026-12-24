@@ -565,7 +565,7 @@ function Navbar() {
 
             <div className="hero-actions">
               <a
-                href="/Prajakta_Sakhare_SD_Resume_24_12_2026.pdf"
+                href="/Prajakta_Sakhare_SD_Resume.pdf"
                 className="btn-primary"
                 download="Prajakta_Sakhare_Resume.pdf"
                 target="_blank"
