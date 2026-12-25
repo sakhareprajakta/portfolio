@@ -246,9 +246,9 @@ function Navbar() {
 
   const roles = [
     "Full-Stack Developer",
-    "React.js Developer",
-    "Node.js Developer",
-    "Frontend & UI Engineer"
+    "Frontend Developer",
+    "Backend Developer",
+    "Software Engineer"
   ];
 
   useEffect(() => {
@@ -990,7 +990,7 @@ function Navbar() {
             <div className="timeline-card">
               <div className="timeline-header">
                 <div>
-                  <h3 className="role-title">Software Developer</h3>
+                  <h3 className="role-title">Web Developer</h3>
                   <h4 className="company-title">
                     Vetrina Healthcare Pvt. Ltd <span className="location-pill">Pune, Maharashtra</span>
                   </h4>
